@@ -21,13 +21,11 @@ mod test {
 
     #[test]
     fn sample_p1() {
-        assert_eq!(solve_p1(SAMPLE), 0)
+        assert_eq!(solve_p1(SAMPLE), todo!())
     }
 
     #[test]
-    #[ignore]
     fn sample_p2() {
-        assert_eq!(solve_p2(SAMPLE), 0)
+        assert_eq!(solve_p2(SAMPLE), todo!())
     }
 }
-
