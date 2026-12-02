@@ -5,11 +5,11 @@ fn main() {
     println!("part 2: {}", solve_p2(s));
 }
 
-fn solve_p1(s: &str) -> usize {
+fn solve_p1(_s: &str) -> usize {
     todo!()
 }
 
-fn solve_p2(s: &str) -> usize {
+fn solve_p2(_s: &str) -> usize {
     todo!()
 }
 
