@@ -17,15 +17,18 @@ fn solve_p2(_s: &str) -> usize {
 mod test {
     use crate::*;
 
-    const SAMPLE: &str = "";
 
     #[test]
     fn sample_p1() {
-        assert_eq!(solve_p1(SAMPLE), todo!())
+        let sample = "";
+        let solution = solve_p1(sample);
+        assert_eq!(solution, 0)
     }
 
     #[test]
     fn sample_p2() {
-        assert_eq!(solve_p2(SAMPLE), todo!())
+        let sample = "";
+        let solution = solve_p2(sample);
+        assert_eq!(solution, 0)
     }
 }
