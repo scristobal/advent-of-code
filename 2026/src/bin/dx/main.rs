@@ -17,7 +17,6 @@ fn solve_p2(_s: &str) -> usize {
 mod test {
     use crate::*;
 
-
     #[test]
     fn sample_p1() {
         let sample = "";
